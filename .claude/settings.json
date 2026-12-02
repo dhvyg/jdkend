@@ -485,6 +485,12 @@
         "source": "github",
         "repo": "google/skills"
       }
+    },
+    "gemini-skills": {
+      "source": {
+        "source": "github",
+        "repo": "google-gemini/gemini-skills"
+      }
     }
   },
   "enabledPlugins": {
@@ -528,6 +534,7 @@
     "unslop@heydamir": true,
     "rederive@rederive": true,
     "google-cloud-developer@google-plugins": true,
+    "gemini-skills@gemini-skills": true,
     "stripe@claude-plugins-official": true,
     "shopify-ai-toolkit@claude-plugins-official": true,
     "intuit-quickbooks@claude-plugins-official": true,
