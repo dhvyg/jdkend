@@ -594,7 +594,7 @@
     "pm-toolkit@pm-skills": false,
     "pm-ai-shipping@pm-skills": false,
     "autoresearch@autoresearch": false,
-    "academic-research-skills@academic-research-skills": false,
+    "academic-research-skills@academic-research-skills": true,
     "lemo-opuscar@lemolab": true,
     "wtt-code-animation-studio-skills@wattter-skills": false,
     "social-media-research-skills@social-media-research-skills": true,
