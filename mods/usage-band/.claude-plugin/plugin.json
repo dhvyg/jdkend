@@ -1,0 +1,7 @@
+{
+ "name": "usage-band",
+ "version": "0.1.0",
+ "description": "Usage band (context, 5h and 7d limits, prompt cache timer) and a Master prompt toggle",
+ "types": "./types/index.d.ts",
+ "license": "MIT"
+}
