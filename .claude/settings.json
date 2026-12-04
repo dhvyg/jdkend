@@ -497,6 +497,12 @@
         "source": "github",
         "repo": "erkamyaman/rea-games"
       }
+    },
+    "education-agent-skills": {
+      "source": {
+        "source": "github",
+        "repo": "GarethManning/education-agent-skills"
+      }
     }
   },
   "enabledPlugins": {
@@ -542,6 +548,7 @@
     "google-cloud-developer@google-plugins": true,
     "gemini-skills@gemini-skills": true,
     "rea-games@rea-games": true,
+    "educator-toolkit@education-agent-skills": true,
     "stripe@claude-plugins-official": true,
     "shopify-ai-toolkit@claude-plugins-official": true,
     "intuit-quickbooks@claude-plugins-official": true,
