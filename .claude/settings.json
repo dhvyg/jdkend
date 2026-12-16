@@ -503,6 +503,12 @@
         "source": "github",
         "repo": "GarethManning/education-agent-skills"
       }
+    },
+    "cli-anything": {
+      "source": {
+        "source": "github",
+        "repo": "HKUDS/CLI-Anything"
+      }
     }
   },
   "enabledPlugins": {
@@ -549,6 +555,7 @@
     "gemini-skills@gemini-skills": true,
     "rea-games@rea-games": true,
     "educator-toolkit@education-agent-skills": true,
+    "cli-anything@cli-anything": true,
     "firecrawl@claude-plugins-official": true,
     "posthog@claude-plugins-official": true,
     "github@claude-plugins-official": true,
