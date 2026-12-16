@@ -551,6 +551,7 @@
     "educator-toolkit@education-agent-skills": true,
     "firecrawl@claude-plugins-official": true,
     "posthog@claude-plugins-official": true,
+    "github@claude-plugins-official": true,
     "stripe@claude-plugins-official": true,
     "shopify-ai-toolkit@claude-plugins-official": true,
     "intuit-quickbooks@claude-plugins-official": true,
