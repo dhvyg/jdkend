@@ -521,6 +521,12 @@
         "source": "github",
         "repo": "basicmachines-co/basic-memory"
       }
+    },
+    "plannotator": {
+      "source": {
+        "source": "github",
+        "repo": "backnotprop/plannotator"
+      }
     }
   },
   "enabledPlugins": {
@@ -570,6 +576,7 @@
     "cli-anything@cli-anything": true,
     "gstack@gstack": true,
     "basic-memory@basicmachines-co": true,
+    "plannotator@plannotator": true,
     "firecrawl@claude-plugins-official": true,
     "posthog@claude-plugins-official": true,
     "github@claude-plugins-official": true,
