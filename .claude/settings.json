@@ -527,6 +527,12 @@
         "source": "github",
         "repo": "backnotprop/plannotator"
       }
+    },
+    "antialgorithm": {
+      "source": {
+        "source": "github",
+        "repo": "mankidev/antialgorithm"
+      }
     }
   },
   "enabledPlugins": {
@@ -577,6 +583,7 @@
     "gstack@gstack": true,
     "basic-memory@basicmachines-co": true,
     "plannotator@plannotator": true,
+    "antialgorithm@antialgorithm": true,
     "firecrawl@claude-plugins-official": true,
     "posthog@claude-plugins-official": true,
     "github@claude-plugins-official": true,
