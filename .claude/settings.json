@@ -509,6 +509,18 @@
         "source": "github",
         "repo": "HKUDS/CLI-Anything"
       }
+    },
+    "gstack": {
+      "source": {
+        "source": "github",
+        "repo": "garrytan/gstack"
+      }
+    },
+    "basicmachines-co": {
+      "source": {
+        "source": "github",
+        "repo": "basicmachines-co/basic-memory"
+      }
     }
   },
   "enabledPlugins": {
@@ -556,6 +568,8 @@
     "rea-games@rea-games": true,
     "educator-toolkit@education-agent-skills": true,
     "cli-anything@cli-anything": true,
+    "gstack@gstack": true,
+    "basic-memory@basicmachines-co": true,
     "firecrawl@claude-plugins-official": true,
     "posthog@claude-plugins-official": true,
     "github@claude-plugins-official": true,
