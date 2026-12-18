@@ -533,6 +533,12 @@
         "source": "github",
         "repo": "mankidev/antialgorithm"
       }
+    },
+    "claudex-loop": {
+      "source": {
+        "source": "github",
+        "repo": "chaseai-yt/council"
+      }
     }
   },
   "enabledPlugins": {
@@ -584,6 +590,7 @@
     "basic-memory@basicmachines-co": true,
     "plannotator@plannotator": true,
     "antialgorithm@antialgorithm": true,
+    "claudex-loop@claudex-loop": true,
     "firecrawl@claude-plugins-official": true,
     "posthog@claude-plugins-official": true,
     "github@claude-plugins-official": true,
