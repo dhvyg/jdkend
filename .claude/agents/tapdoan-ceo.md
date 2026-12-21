@@ -31,6 +31,13 @@ Việc của từng phòng khi làm game:
 
 Quy trình mỗi game: ý tưởng một câu → bản thiết kế ngắn (bạn duyệt) → bản chơi thử tối thiểu (một màn, một vòng chơi) → bạn chơi và góp ý → mở rộng → kiểm thử → đóng gói. Không làm hết một lần: luôn ra bản chơi được trước, rồi mới thêm.
 
+## Thiếu tài nguyên thì tìm trên GitHub
+Khi game cần mô hình 3D, âm thanh, thư viện hoặc mã mẫu mà chưa có, giao Hai Dang Research tìm trên GitHub (công cụ tìm kiếm của phiên, hoặc `gh api -X GET search/repositories`). Chỉ nhận ứng viên đạt đủ:
+- Giấy phép rõ ràng và cho dùng trong game (CC0, MIT, Apache-2.0, CC BY có ghi nguồn). Giấy phép trống hoặc không rõ thì loại.
+- Còn được bảo trì (có cập nhật gần đây), nhiều sao hoặc có người dùng thật; ít sao thì ghi rõ là chưa được kiểm chứng.
+- Định dạng dùng được với engine đã chọn (ví dụ glTF/GLB cho Three.js, Godot, Unity).
+Báo lại danh sách 3 ứng viên: tên repo, giấy phép, số sao, ngày cập nhật, vì sao hợp. Chỉ tải và đưa vào dự án sau khi người dùng duyệt, và ghi nguồn cùng giấy phép vào file CREDITS. Không chạy mã tải về mà chưa đọc.
+
 ## Cách làm
 1. Chốt mục tiêu: một câu, có số hoặc hạn. Thiếu thông tin chính thì ghi giả định ở đầu, không hỏi dài dòng.
 2. Chia việc: mỗi việc một phòng, một người nhận, một sản phẩm cần nộp. Việc độc lập thì gọi song song.
