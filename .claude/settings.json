@@ -539,6 +539,12 @@
         "source": "github",
         "repo": "chaseai-yt/council"
       }
+    },
+    "waza": {
+      "source": {
+        "source": "github",
+        "repo": "tw93/waza"
+      }
     }
   },
   "enabledPlugins": {
@@ -673,6 +679,7 @@
     "openseo@openseo": true,
     "motionsites-web-builder@motionsites": true,
     "claude-seo@agricidaniel-claude-seo": true,
-    "social-media-skills@social-media-skills": true
+    "social-media-skills@social-media-skills": true,
+    "waza-health@waza": true
   }
 }
