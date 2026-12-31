@@ -545,6 +545,18 @@
         "source": "github",
         "repo": "tw93/waza"
       }
+    },
+    "jmunch": {
+      "source": {
+        "source": "github",
+        "repo": "jgravelle/jcodemunch-mcp"
+      }
+    },
+    "token-pilot": {
+      "source": {
+        "source": "github",
+        "repo": "Digital-Threads/token-pilot"
+      }
     }
   },
   "enabledPlugins": {
@@ -680,6 +692,9 @@
     "motionsites-web-builder@motionsites": true,
     "claude-seo@agricidaniel-claude-seo": true,
     "social-media-skills@social-media-skills": true,
-    "waza-health@waza": true
+    "waza-health@waza": true,
+    "jcodemunch@jmunch": true,
+    "jdocmunch@jmunch": true,
+    "token-pilot@token-pilot": true
   }
 }
