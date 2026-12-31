@@ -563,6 +563,12 @@
         "source": "github",
         "repo": "kaankiziltug/logo-design-skill"
       }
+    },
+    "spannercg": {
+      "source": {
+        "source": "github",
+        "repo": "cloudspannerecosystem/spannercg"
+      }
     }
   },
   "enabledPlugins": {
@@ -702,6 +708,7 @@
     "jcodemunch@jmunch": true,
     "jdocmunch@jmunch": true,
     "token-pilot@token-pilot": true,
-    "logo-design@logo-design-skill": true
+    "logo-design@logo-design-skill": true,
+    "spannercg@spannercg": true
   }
 }
