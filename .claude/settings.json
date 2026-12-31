@@ -557,6 +557,12 @@
         "source": "github",
         "repo": "Digital-Threads/token-pilot"
       }
+    },
+    "logo-design-skill": {
+      "source": {
+        "source": "github",
+        "repo": "kaankiziltug/logo-design-skill"
+      }
     }
   },
   "enabledPlugins": {
@@ -695,6 +701,7 @@
     "waza-health@waza": true,
     "jcodemunch@jmunch": true,
     "jdocmunch@jmunch": true,
-    "token-pilot@token-pilot": true
+    "token-pilot@token-pilot": true,
+    "logo-design@logo-design-skill": true
   }
 }
