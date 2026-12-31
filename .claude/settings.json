@@ -709,6 +709,6 @@
     "jdocmunch@jmunch": true,
     "token-pilot@token-pilot": true,
     "logo-design@logo-design-skill": true,
-    "spannercg@spannercg": true
+    "spannercg@spannercg": false
   }
 }
