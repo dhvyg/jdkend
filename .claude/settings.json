@@ -569,6 +569,18 @@
         "source": "github",
         "repo": "cloudspannerecosystem/spannercg"
       }
+    },
+    "kyanitelabs-kinocut": {
+      "source": {
+        "source": "github",
+        "repo": "KyaniteLabs/kinocut"
+      }
+    },
+    "matrodrigs": {
+      "source": {
+        "source": "github",
+        "repo": "matrodrigs/shotcut-mcp"
+      }
     }
   },
   "enabledPlugins": {
@@ -709,6 +721,8 @@
     "jdocmunch@jmunch": true,
     "token-pilot@token-pilot": true,
     "logo-design@logo-design-skill": true,
-    "spannercg@spannercg": false
+    "spannercg@spannercg": false,
+    "kinocut@kyanitelabs-kinocut": true,
+    "shotcut-mcp@matrodrigs": false
   }
 }
