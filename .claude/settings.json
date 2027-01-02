@@ -581,6 +581,12 @@
         "source": "github",
         "repo": "matrodrigs/shotcut-mcp"
       }
+    },
+    "bang-motion": {
+      "source": {
+        "source": "github",
+        "repo": "bangtutorial/bang-motion"
+      }
     }
   },
   "enabledPlugins": {
@@ -723,6 +729,7 @@
     "logo-design@logo-design-skill": true,
     "spannercg@spannercg": false,
     "kinocut@kyanitelabs-kinocut": true,
-    "shotcut-mcp@matrodrigs": false
+    "shotcut-mcp@matrodrigs": false,
+    "bang-motion@bang-motion": true
   }
 }
